@@ -1,0 +1,48 @@
+test_cancel (test_exchange.ExchangeTests.test_cancel) ... ok
+test_cancel_fifo (test_exchange.ExchangeTests.test_cancel_fifo) ... ok
+test_cash_ledger_and_liquidation (test_exchange.ExchangeTests.test_cash_ledger_and_liquidation) ... ok
+test_duplicate_id_rejected (test_exchange.ExchangeTests.test_duplicate_id_rejected) ... ok
+test_exhaustive_transition_matches_exchange (test_exchange.ExchangeTests.test_exhaustive_transition_matches_exchange) ... ok
+test_fifo (test_exchange.ExchangeTests.test_fifo) ... ok
+test_independent_paths_match (test_exchange.ExchangeTests.test_independent_paths_match) ... ok
+test_invalid_price_rejected (test_exchange.ExchangeTests.test_invalid_price_rejected) ... ok
+test_invalid_quantity_rejected (test_exchange.ExchangeTests.test_invalid_quantity_rejected) ... ok
+test_limit_price (test_exchange.ExchangeTests.test_limit_price) ... ok
+test_maker_price (test_exchange.ExchangeTests.test_maker_price) ... ok
+test_marketable_remainder_rests (test_exchange.ExchangeTests.test_marketable_remainder_rests) ... ok
+test_no_crossed_book (test_exchange.ExchangeTests.test_no_crossed_book) ... ok
+test_price_priority (test_exchange.ExchangeTests.test_price_priority) ... ok
+test_unfilled_ioc_does_not_rest (test_exchange.ExchangeTests.test_unfilled_ioc_does_not_rest) ... ok
+test_abstention_has_zero_pnl (test_model.ModelTests.test_abstention_has_zero_pnl) ... ok
+test_adverse_selection_markout (test_model.ModelTests.test_adverse_selection_markout) ... ok
+test_deterministic_tape (test_model.ModelTests.test_deterministic_tape) ... ok
+test_dp_against_direct_recursive_enumeration (test_model.ModelTests.test_dp_against_direct_recursive_enumeration) ... ok
+test_forecast_scoring (test_model.ModelTests.test_forecast_scoring) ... ok
+test_invalid_kernel (test_model.ModelTests.test_invalid_kernel) ... ok
+test_inventory_constraint (test_model.ModelTests.test_inventory_constraint) ... ok
+test_no_fill_no_inventory (test_model.ModelTests.test_no_fill_no_inventory) ... ok
+test_no_lookahead_policy_observes_previous_side (test_model.ModelTests.test_no_lookahead_policy_observes_previous_side) ... ok
+test_paired_bootstrap_constant (test_model.ModelTests.test_paired_bootstrap_constant) ... ok
+test_paired_bootstrap_zero (test_model.ModelTests.test_paired_bootstrap_zero) ... ok
+test_policy_never_breaks_bounds (test_model.ModelTests.test_policy_never_breaks_bounds) ... ok
+test_pooled_rows (test_model.ModelTests.test_pooled_rows) ... ok
+test_positive_smoothed_probabilities (test_model.ModelTests.test_positive_smoothed_probabilities) ... ok
+test_terminal_values (test_model.ModelTests.test_terminal_values) ... ok
+test_valid_kernels (test_model.ModelTests.test_valid_kernels) ... ok
+test_format_and_aggressor_direction (test_realdata.RealDataTests.test_format_and_aggressor_direction) ... ok
+test_reject_nonmonotone_timestamps (test_realdata.RealDataTests.test_reject_nonmonotone_timestamps) ... ok
+test_reject_unpaired_files (test_realdata.RealDataTests.test_reject_unpaired_files) ... ok
+test_exact_policy_evaluation (test_robust.RobustTests.test_exact_policy_evaluation) ... ok
+test_feasibility (test_robust.RobustTests.test_feasibility) ... ok
+test_full_radius (test_robust.RobustTests.test_full_radius) ... ok
+test_independent_linprog_dual_check (test_robust.RobustTests.test_independent_linprog_dual_check) ... ok
+test_known_mass_transfer (test_robust.RobustTests.test_known_mass_transfer) ... ok
+test_robust_value_nonincreasing (test_robust.RobustTests.test_robust_value_nonincreasing) ... ok
+test_ties_do_not_change_value (test_robust.RobustTests.test_ties_do_not_change_value) ... ok
+test_zero_radius (test_robust.RobustTests.test_zero_radius) ... ok
+test_zero_radius_reproduces_nominal (test_robust.RobustTests.test_zero_radius_reproduces_nominal) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.663s
+
+OK

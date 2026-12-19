@@ -1,0 +1,122 @@
+{
+  "status": "post_hoc_AAPL_own_mean",
+  "fit_dates": [
+    "20250310",
+    "20250311"
+  ],
+  "parameters": {
+    "marginal_shape": 0.2656811504355141,
+    "shared_weight": 0.0986146714686567,
+    "shared_mle": 0.45981487323428694,
+    "side_shapes": [
+      0.2734059139347481,
+      0.2575251422581794
+    ]
+  },
+  "daily": {
+    "20250312": {
+      "marks": 150082,
+      "bins": 46560,
+      "loss": {
+        "poisson": 1.904532824920611,
+        "per_side_nb": 0.8551926894139112,
+        "independent": 0.8548432966728314,
+        "shared": 1.0635761675331314,
+        "mixture": 0.8525578347422479,
+        "independent_at_shared_mle": 0.8951757652679275,
+        "shared_at_shared_mle": 1.0700006058333356
+      }
+    },
+    "20250313": {
+      "marks": 143889,
+      "bins": 46560,
+      "loss": {
+        "poisson": 2.115920367473537,
+        "per_side_nb": 0.8566673902334194,
+        "independent": 0.8563638269164912,
+        "shared": 1.1070320008237677,
+        "mixture": 0.8553627513618122,
+        "independent_at_shared_mle": 0.9100152565214735,
+        "shared_at_shared_mle": 1.1208073028728094
+      }
+    },
+    "20250314": {
+      "marks": 134520,
+      "bins": 46560,
+      "loss": {
+        "poisson": 1.9007002475328607,
+        "per_side_nb": 0.8876695649908994,
+        "independent": 0.8876292111073074,
+        "shared": 1.0978359867149499,
+        "mixture": 0.8846439732572733,
+        "independent_at_shared_mle": 0.9396160008973068,
+        "shared_at_shared_mle": 1.1126019644530853
+      }
+    }
+  },
+  "marks": 428491,
+  "loss": {
+    "poisson": 1.9743144161330233,
+    "per_side_nb": 0.865883654985731,
+    "independent": 0.8656466712733614,
+    "shared": 1.0889243015025605,
+    "mixture": 0.8635728245565351,
+    "independent_at_shared_mle": 0.9141104454685515,
+    "shared_at_shared_mle": 1.1004359232421996
+  },
+  "paired_5min": {
+    "independent_vs_shared": {
+      "gain": 0.22327763022919903,
+      "low": 0.2166135523460584,
+      "high": 0.22946932594086705,
+      "wins": 3
+    },
+    "mixture_vs_independent": {
+      "gain": 0.0020738467168262935,
+      "low": 0.0017710929165486468,
+      "high": 0.002405242568527086,
+      "wins": 3
+    },
+    "mixture_vs_shared": {
+      "gain": 0.22535147694602534,
+      "low": 0.21876395302131027,
+      "high": 0.23145948887985263,
+      "wins": 3
+    },
+    "mixture_vs_per_side_nb": {
+      "gain": 0.0023108304291960856,
+      "low": 0.002003730879078078,
+      "high": 0.002642950084518075,
+      "wins": 3
+    },
+    "per_side_nb_vs_poisson": {
+      "gain": 1.108430761147292,
+      "low": 1.01410700785292,
+      "high": 1.2246685678655271,
+      "wins": 3
+    },
+    "independent_at_shared_mle_vs_shared_at_shared_mle": {
+      "gain": 0.1863254777736481,
+      "low": 0.18087540571435462,
+      "high": 0.1919542038644561,
+      "wins": 3
+    }
+  },
+  "apple_nb_vs_poisson_by_count": {
+    "empty": {
+      "bins": 75085,
+      "marks": 0,
+      "gain_nats": 124376.1204204434
+    },
+    "one_to_nine": {
+      "bins": 53259,
+      "marks": 189440,
+      "gain_nats": 44578.82671927446
+    },
+    "ten_plus": {
+      "bins": 11336,
+      "marks": 239051,
+      "gain_nats": 305997.65813504654
+    }
+  }
+}

@@ -1,0 +1,9 @@
+model,penalty,validation_log_loss,chosen
+imbalance,0.001,1.0608596152527292,False
+imbalance,0.01,1.0605766613439775,True
+imbalance,0.1,1.0612478377072403,False
+imbalance,1.0,1.0697927701469514,False
+full,0.001,1.0332636517744487,False
+full,0.01,1.0322491895106227,True
+full,0.1,1.0352733851239533,False
+full,1.0,1.0586188752962744,False

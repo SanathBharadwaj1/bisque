@@ -1,0 +1,1 @@
+Repeated full protocol; all five primary data CSVs and exploratory exact-value CSV match byte for byte.

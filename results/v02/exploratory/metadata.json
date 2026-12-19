@@ -1,0 +1,22 @@
+{
+  "exploratory": true,
+  "held_out_symbol": "INTC",
+  "training_symbols": [
+    "AAPL",
+    "AMZN",
+    "GOOG",
+    "MSFT"
+  ],
+  "cut_seconds_since_midnight": [
+    48240,
+    52920
+  ],
+  "train_n": 687397,
+  "validation_n": 177893,
+  "test_n": 148885,
+  "pooled_full_minus_local_imbalance_block_interval": [
+    0.012867486650552557,
+    0.008124388859187825,
+    0.017586613427539085
+  ]
+}

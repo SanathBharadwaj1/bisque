@@ -1,0 +1,33 @@
+{
+  "frozen_before_holdout_replay": true,
+  "files": {
+    "research/PROTOCOL_V04.md": "535d4d0a2648003adaba185bb83af14523f71e40cd92a7dfeac3147b96bbe627",
+    "cpp/mbo_replay.cpp": "054e70e429429bde1d84520633514c53f182dfdb977ed54946bf438f95fe5b1d",
+    "bisque/mbo.py": "13eb84d856824047a7cb08270b08a8b709d0d6626c688e4351083b77ee5cdc0b",
+    "bisque/mbo_forecast.py": "f769b1801248816444177491785874b7e66fa0f63b4ad1c0cef330eccf999df0",
+    "bisque/mbo_control.py": "c29f59db7f8be0367cafffe714c2ebd386735b95818b620bbca68fbfa50d6a2e",
+    "bisque/mbo_audit.py": "2a989477105f7878a6eab178465762ea1ed63ab15decdb807ceca99c681aa276",
+    "results/v04/models/frozen_models.json": "76065389228c8ce9481ba23a1e91d6ed853557ecd1319a7b1b46a81fed910f23",
+    "results/v04/models/frozen_policies.npz": "428f6a379391d9f6de3b46b2de42f686511322c831b5478ad4e8e5f0bf02bbec",
+    "results/v04/models/policy_metadata.json": "1f3d6ae324b3116c189059046047f0ee8c953a5ba9602c4030a00f00d12a9c84"
+  },
+  "frozen_partitions": {
+    "training": [
+      "20250203",
+      "20250204",
+      "20250205"
+    ],
+    "validation": [
+      "20250206",
+      "20250207"
+    ],
+    "test": [
+      "20250210",
+      "20250211",
+      "20250212",
+      "20250213",
+      "20250214"
+    ]
+  },
+  "note": "Holdout ZIP directory listing only before freeze. Market records were not decoded or used for tuning."
+}

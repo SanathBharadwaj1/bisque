@@ -1,0 +1,7 @@
+latency_ms,cancel_credit,attempted,shadow_fills,fill_fraction,mean_markout_bps,statuses
+0,False,288,36,0.125,0.7776550874211097,"{""censored_crossed"": 10, ""censored_outside_depth"": 8, ""expired"": 234, ""shadow_filled"": 36}"
+0,True,288,56,0.19444444444444445,1.0265660705057125,"{""censored_crossed"": 9, ""censored_outside_depth"": 8, ""expired"": 215, ""shadow_filled"": 56}"
+5,False,288,32,0.1111111111111111,0.5468540942961733,"{""censored_crossed"": 9, ""censored_outside_depth"": 11, ""expired"": 224, ""not_resting_at_activation"": 12, ""shadow_filled"": 32}"
+5,True,288,52,0.18055555555555555,1.0478029093347587,"{""censored_crossed"": 9, ""censored_outside_depth"": 11, ""expired"": 204, ""not_resting_at_activation"": 12, ""shadow_filled"": 52}"
+25,False,288,39,0.13541666666666666,0.6021368240245571,"{""censored_crossed"": 10, ""censored_outside_depth"": 13, ""expired"": 195, ""not_resting_at_activation"": 29, ""shadow_filled"": 39, ""stale_at_activation"": 2}"
+25,True,288,57,0.19791666666666666,0.8504527812376727,"{""censored_crossed"": 9, ""censored_outside_depth"": 12, ""expired"": 179, ""not_resting_at_activation"": 29, ""shadow_filled"": 57, ""stale_at_activation"": 2}"

@@ -1,0 +1,37 @@
+{
+  "tau_seconds": 0.1,
+  "base_per_second": [
+    3.0,
+    2.0,
+    1.5
+  ],
+  "alpha": [
+    [
+      0.32,
+      0.12,
+      0.06
+    ],
+    [
+      0.18,
+      0.22,
+      0.08
+    ],
+    [
+      0.09,
+      0.17,
+      0.25
+    ]
+  ],
+  "seeds": [
+    31001,
+    31002,
+    31003
+  ],
+  "discrete_seed_offset": 100,
+  "duration_seconds": 3200,
+  "burn_in_seconds": 100,
+  "train_end_seconds": 2400,
+  "test_start_seconds": 2400,
+  "discrete_bin_ms": 20.0,
+  "note": "Known decay; synthetic calibration tests parameter recovery, not real market structure."
+}

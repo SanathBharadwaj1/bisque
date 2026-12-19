@@ -1,0 +1,135 @@
+{
+  "protocol": "research/PROTOCOL_V03.md",
+  "model": "predictable discrete-time marked Poisson Hawkes count model",
+  "mark_order": [
+    "add_bid",
+    "add_ask",
+    "cancel_bid",
+    "cancel_ask",
+    "execute_bid",
+    "execute_ask",
+    "other"
+  ],
+  "decay_grid_seconds": [
+    0.02,
+    0.1,
+    0.5,
+    2.0
+  ],
+  "cuts_seconds_after_open": [
+    0,
+    14040,
+    18720,
+    23400
+  ],
+  "row_mass_cap": 0.995,
+  "bootstrap": "joint aligned 60-second blocks, 1000 draws; conditional same-day only",
+  "sessions": [
+    {
+      "name": "AAPL_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_AAPL_2012-06-21_5.zip",
+      "sha256": "46419dd0d6106be5fcf43600ccd08b2baa5d4cfb76284f1c58773537a3adac50",
+      "events": 301587,
+      "occupied_bins": 102652,
+      "total_bins": 2340000,
+      "zero_bins": 2237348,
+      "multi_event_bins": 58714,
+      "same_timestamp_events": 14194,
+      "bin_ms": 10.0,
+      "marks": {
+        "add_bid": 64341,
+        "add_ask": 79481,
+        "cancel_bid": 55787,
+        "cancel_ask": 66988,
+        "execute_bid": 12168,
+        "execute_ask": 11490,
+        "other": 11332
+      }
+    },
+    {
+      "name": "AMZN_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_AMZN_2012-06-21_5.zip",
+      "sha256": "23290152d0a588359ac59a969d385748112de5733065c81f5ba3ae9d770f74db",
+      "events": 155935,
+      "occupied_bins": 59757,
+      "total_bins": 2340000,
+      "zero_bins": 2280243,
+      "multi_event_bins": 30778,
+      "same_timestamp_events": 7358,
+      "bin_ms": 10.0,
+      "marks": {
+        "add_bid": 37547,
+        "add_ask": 39834,
+        "cancel_bid": 33523,
+        "cancel_ask": 33612,
+        "execute_bid": 4166,
+        "execute_ask": 4808,
+        "other": 2445
+      }
+    },
+    {
+      "name": "GOOG_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_GOOG_2012-06-21_5.zip",
+      "sha256": "a1146b74a3951cc34a8571c75940b7fd498445e48949123cae88a29a4e8b5441",
+      "events": 112673,
+      "occupied_bins": 45701,
+      "total_bins": 2340000,
+      "zero_bins": 2294299,
+      "multi_event_bins": 22463,
+      "same_timestamp_events": 6950,
+      "bin_ms": 10.0,
+      "marks": {
+        "add_bid": 25463,
+        "add_ask": 29444,
+        "cancel_bid": 22242,
+        "cancel_ask": 23846,
+        "execute_bid": 3735,
+        "execute_ask": 4030,
+        "other": 3913
+      }
+    },
+    {
+      "name": "INTC_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_INTC_2012-06-21_5.zip",
+      "sha256": "2c76234e46906591598b893c5bab853f67e956c1520171b36f7df644dc35c96e",
+      "events": 581030,
+      "occupied_bins": 126786,
+      "total_bins": 2340000,
+      "zero_bins": 2213214,
+      "multi_event_bins": 63297,
+      "same_timestamp_events": 51189,
+      "bin_ms": 10.0,
+      "marks": {
+        "add_bid": 151633,
+        "add_ask": 131654,
+        "cancel_bid": 143674,
+        "cancel_ask": 121586,
+        "execute_bid": 16923,
+        "execute_ask": 12001,
+        "other": 3559
+      }
+    },
+    {
+      "name": "MSFT_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_MSFT_2012-06-21_5.zip",
+      "sha256": "94e65c07786b8d54712fe9a12aee29d51f418d402e96b6e21b4af1d0bd44131d",
+      "events": 595800,
+      "occupied_bins": 123533,
+      "total_bins": 2340000,
+      "zero_bins": 2216467,
+      "multi_event_bins": 58708,
+      "same_timestamp_events": 40602,
+      "bin_ms": 10.0,
+      "marks": {
+        "add_bid": 137433,
+        "add_ask": 155842,
+        "cancel_bid": 128516,
+        "cancel_ask": 140595,
+        "execute_bid": 15019,
+        "execute_ask": 14779,
+        "other": 3616
+      }
+    }
+  ],
+  "test_events": 449250
+}

@@ -1,0 +1,7 @@
+session,model,test_events,mean_test_log_likelihood
+synthetic_43001,pooled,4799,2.1565146029048967
+synthetic_43001,state_conditioned,4799,2.191712720840134
+synthetic_43002,pooled,4799,2.200647539743107
+synthetic_43002,state_conditioned,4799,2.236760505401236
+synthetic_43003,pooled,4799,2.1715023177652606
+synthetic_43003,state_conditioned,4799,2.205923779413319

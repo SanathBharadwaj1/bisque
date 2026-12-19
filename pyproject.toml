@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bisque-market-research"
+version = "0.7.1"
+description = "Research on market microstructure, order flow and stochastic market making"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.11,<2", "zstandard>=0.22,<1"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7,<4"]
+validation = ["scipy>=1.11,<2"]
+mbo-audit = ["pandas>=2,<3"]
+note = ["reportlab>=4,<5", "pandas>=2,<3", "matplotlib>=3.7,<4"]
+
+[tool.setuptools]
+packages = ["bisque"]

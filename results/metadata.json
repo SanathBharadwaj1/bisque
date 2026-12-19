@@ -1,0 +1,71 @@
+{
+  "version": "0.1.0",
+  "synthetic": true,
+  "quick": false,
+  "config": {
+    "horizon": 80,
+    "max_inventory": 4,
+    "fee": 0.12,
+    "risk": 0.035,
+    "liquidation_cost": 1.1
+  },
+  "regimes": [
+    {
+      "name": "baseline",
+      "persistence": 0.66,
+      "adverse": 0.56,
+      "liquidity": 0.88,
+      "deep": 0.31
+    },
+    {
+      "name": "adverse_selection",
+      "persistence": 0.66,
+      "adverse": 0.83,
+      "liquidity": 0.88,
+      "deep": 0.31
+    },
+    {
+      "name": "low_liquidity",
+      "persistence": 0.66,
+      "adverse": 0.56,
+      "liquidity": 0.48,
+      "deep": 0.13
+    },
+    {
+      "name": "persistent_flow",
+      "persistence": 0.86,
+      "adverse": 0.62,
+      "liquidity": 0.88,
+      "deep": 0.31
+    },
+    {
+      "name": "reversed_flow",
+      "persistence": 0.28,
+      "adverse": 0.56,
+      "liquidity": 0.88,
+      "deep": 0.31
+    }
+  ],
+  "train_seed_range": [
+    11000,
+    11199
+  ],
+  "test_seed_range": [
+    21000,
+    21499
+  ],
+  "paths_per_regime": 500,
+  "policy_count": 6,
+  "bootstrap_draws": 2000,
+  "book_full_path_cross_checks": 30,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "conditional_fitted_expected_value": 19.890374777943418,
+  "pooled_fitted_expected_value": 27.36419429081852,
+  "conditional_expected_mid_move_by_signal": {
+    "-1": -0.1187345663274597,
+    "0": 0.009451572505375597,
+    "1": 0.13099721630915342
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "20250303": {
+    "AAPL": {
+      "member_sha256": "9f1791c3caa4638ebc8687242179a5d389c5e947d6ea23b1476d96dcabee07d8",
+      "raw_rows": 6151495,
+      "regular_events": 5771785,
+      "bad_clock_flags": 1,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 126,
+      "level_audits": 6
+    },
+    "MSFT": {
+      "member_sha256": "079065e3203a4ab1f025fa92f1ff9eb8e24a9b8b4ae1114cd430e96ec2ecd31f",
+      "raw_rows": 5314517,
+      "regular_events": 5068640,
+      "bad_clock_flags": 1,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 3,
+      "level_audits": 5
+    },
+    "NVDA": {
+      "member_sha256": "9cea1a62c3bd4cd34b0ffcb183d73daf9d1d74bd1a254e0c51fbc514f4790d1e",
+      "raw_rows": 17390841,
+      "regular_events": 15783810,
+      "bad_clock_flags": 1,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 1305,
+      "level_audits": 18
+    },
+    "QQQ": {
+      "member_sha256": "e705294798d04f5c85ca1e4547ed1c38b57139c901f15d6cdd725728955d1600",
+      "raw_rows": 38300970,
+      "regular_events": 36918935,
+      "bad_clock_flags": 1,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 17,
+      "level_audits": 42
+    }
+  },
+  "20250304": {
+    "AAPL": {
+      "member_sha256": "7f8178998c5bc07c5ceb6ceb64787f987da3f5742c5848e7db8ad0d378650cf6",
+      "raw_rows": 9607551,
+      "regular_events": 9151995,
+      "bad_clock_flags": 930,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 135,
+      "level_audits": 14
+    },
+    "MSFT": {
+      "member_sha256": "5ec1677ff87a671d2416ef12d403cc19420e39ae7a3659e0d7654736bdbee875",
+      "raw_rows": 4005215,
+      "regular_events": 3700767,
+      "bad_clock_flags": 1380,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 3,
+      "level_audits": 4
+    },
+    "NVDA": {
+      "member_sha256": "f4ccf1a533a79fe648fae55d99042682cec4c6e30c2a901a97ec990a23a7e84b",
+      "raw_rows": 16666229,
+      "regular_events": 14809095,
+      "bad_clock_flags": 25058,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 1835,
+      "level_audits": 23
+    },
+    "QQQ": {
+      "member_sha256": "e6182d18ae236b8cf731042b07417865b9fd556a70e03b17d5c366e8b10e877b",
+      "raw_rows": 46630791,
+      "regular_events": 43798247,
+      "bad_clock_flags": 1042,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 16,
+      "level_audits": 67
+    }
+  },
+  "20250305": {
+    "AAPL": {
+      "member_sha256": "33dfb21ba603001c38fbd8c4229bca0e96097d3c804e55562bb4dfbbfe0339c5",
+      "raw_rows": 6626244,
+      "regular_events": 6246261,
+      "bad_clock_flags": 831,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 32,
+      "level_audits": 6
+    },
+    "MSFT": {
+      "member_sha256": "0cf79914fbe0b8f40ad856a633f7d369b667f3afe5a1d9d296cb50345f57d572",
+      "raw_rows": 4015651,
+      "regular_events": 3727426,
+      "bad_clock_flags": 2111,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 6,
+      "level_audits": 7
+    },
+    "NVDA": {
+      "member_sha256": "53fa4f4c8ff2f02cae1066fe8699471c0efe5546295b460dee885da04bdbdc53",
+      "raw_rows": 19329935,
+      "regular_events": 17923349,
+      "bad_clock_flags": 29303,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 1210,
+      "level_audits": 18
+    },
+    "QQQ": {
+      "member_sha256": "df6b424a28b19b7273e4ca452297893de227b26a46a4a67e011f771b92aa7b95",
+      "raw_rows": 40287489,
+      "regular_events": 38412418,
+      "bad_clock_flags": 1686,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 17,
+      "level_audits": 43
+    }
+  },
+  "20250306": {
+    "AAPL": {
+      "member_sha256": "f3e86917309b1d31235823bf5c0ca08808c1f84927a2662681182107dbefd367",
+      "raw_rows": 8440812,
+      "regular_events": 8029007,
+      "bad_clock_flags": 1245,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 54,
+      "level_audits": 10
+    },
+    "MSFT": {
+      "member_sha256": "9c269774a86b5fd2778f803535de52bcf8853bafede2275024b115558a2a112f",
+      "raw_rows": 3911269,
+      "regular_events": 3612016,
+      "bad_clock_flags": 1394,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 1,
+      "level_audits": 5
+    },
+    "NVDA": {
+      "member_sha256": "5cfc4c03ead6ad3b52e30a8ad75944378e79951319513f403a9f24cf469f5ed2",
+      "raw_rows": 19321783,
+      "regular_events": 17754270,
+      "bad_clock_flags": 25471,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 2102,
+      "level_audits": 16
+    },
+    "QQQ": {
+      "member_sha256": "996c13ea25a00c56ee168b3d178676531640bd925d5f85da6fd89b2bedf9cced",
+      "raw_rows": 32285424,
+      "regular_events": 30188656,
+      "bad_clock_flags": 1300,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 24,
+      "level_audits": 43
+    }
+  },
+  "20250307": {
+    "AAPL": {
+      "member_sha256": "d66e53314e709cbebbb8c4e5e8820f02ddea9325135fd15b99e67127ab916426",
+      "raw_rows": 9269066,
+      "regular_events": 8881554,
+      "bad_clock_flags": 896,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 96,
+      "level_audits": 11
+    },
+    "MSFT": {
+      "member_sha256": "c3ce11ca8afcaae1a3922b21a15f37068e5e9bae8d9439602039e4dcd7a2c568",
+      "raw_rows": 3818263,
+      "regular_events": 3535734,
+      "bad_clock_flags": 1296,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 3,
+      "level_audits": 6
+    },
+    "NVDA": {
+      "member_sha256": "3f7858a471cc7b017d5e51732425763de0dc51e3fdf4eb55c361918e12638da0",
+      "raw_rows": 19763185,
+      "regular_events": 18136104,
+      "bad_clock_flags": 28384,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 2839,
+      "level_audits": 30
+    },
+    "QQQ": {
+      "member_sha256": "267a29686c929edeb042774b21e86e74e012d9049f80ab935060439865d24806",
+      "raw_rows": 41869672,
+      "regular_events": 40123518,
+      "bad_clock_flags": 1525,
+      "clamped_receive_timestamps": 0,
+      "regular_invalid_or_crossed_groups": 0,
+      "priority_mismatch": 23,
+      "level_audits": 53
+    }
+  }
+}

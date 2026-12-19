@@ -1,0 +1,76 @@
+{
+  "data_kind": "synthetic fixture, NOT historical",
+  "synthetic": true,
+  "sessions": [
+    {
+      "name": "synthetic_43001",
+      "source": "independent queue-reactive fixture generator",
+      "sha256": "30b73d6fb8d106f88f8bef8906ae67c5bd6ada47de5d79db7db4529cade8617e",
+      "synthetic": true,
+      "rows": 24000,
+      "depth": 5,
+      "first_seconds": 34200.007199302985,
+      "last_seconds": 34374.85533737825,
+      "valid_rows": 24000,
+      "invalid_rows": 0,
+      "same_timestamp_events": 0,
+      "event_counts": {
+        "1": 10319,
+        "2": 1307,
+        "3": 3840,
+        "4": 8534
+      }
+    },
+    {
+      "name": "synthetic_43002",
+      "source": "independent queue-reactive fixture generator",
+      "sha256": "a96b3eeb02a7dcc738fa314aa381036e7fd2f9b1dc5fe480ecbeae652f35801c",
+      "synthetic": true,
+      "rows": 24000,
+      "depth": 5,
+      "first_seconds": 34200.018907856895,
+      "last_seconds": 34378.15860570486,
+      "valid_rows": 24000,
+      "invalid_rows": 0,
+      "same_timestamp_events": 0,
+      "event_counts": {
+        "1": 10331,
+        "2": 1241,
+        "3": 3848,
+        "4": 8580
+      }
+    },
+    {
+      "name": "synthetic_43003",
+      "source": "independent queue-reactive fixture generator",
+      "sha256": "add4898e8c6cb1f9277c8be80937edff2c009b3c01a3924edc6c32288e4b4706",
+      "synthetic": true,
+      "rows": 24000,
+      "depth": 5,
+      "first_seconds": 34200.01112850803,
+      "last_seconds": 34375.3277254046,
+      "valid_rows": 24000,
+      "invalid_rows": 0,
+      "same_timestamp_events": 0,
+      "event_counts": {
+        "1": 10298,
+        "2": 1298,
+        "3": 3785,
+        "4": 8619
+      }
+    }
+  ],
+  "forecast_horizon_events": 20,
+  "train_n": 42990,
+  "validation_n": 14340,
+  "test_n": 14340,
+  "primary_delta_full_minus_imbalance_log_loss": -0.031702379913919235,
+  "paired_block_bootstrap_ci_95": [
+    -0.0446371107576247,
+    -0.019531788716556354
+  ],
+  "bootstrap_block_examples": 200,
+  "bootstrap_draws": 1000,
+  "quick": false,
+  "split": "chronological within each session; not cross-date holdout"
+}

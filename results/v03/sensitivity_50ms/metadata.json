@@ -1,0 +1,51 @@
+{
+  "protocol": "research/PROTOCOL_V03.md",
+  "model": "predictable discrete-time marked Poisson Hawkes count model",
+  "mark_order": [
+    "add_bid",
+    "add_ask",
+    "cancel_bid",
+    "cancel_ask",
+    "execute_bid",
+    "execute_ask",
+    "other"
+  ],
+  "decay_grid_seconds": [
+    0.02,
+    0.1,
+    0.5,
+    2.0
+  ],
+  "cuts_seconds_after_open": [
+    0,
+    14040,
+    18720,
+    23400
+  ],
+  "row_mass_cap": 0.995,
+  "bootstrap": "joint aligned 60-second blocks, 1000 draws; conditional same-day only",
+  "sessions": [
+    {
+      "name": "AAPL_2012-06-21_34200000_57600000_5",
+      "archive": "LOBSTER_SampleFile_AAPL_2012-06-21_5.zip",
+      "sha256": "46419dd0d6106be5fcf43600ccd08b2baa5d4cfb76284f1c58773537a3adac50",
+      "events": 301587,
+      "occupied_bins": 72142,
+      "total_bins": 468000,
+      "zero_bins": 395858,
+      "multi_event_bins": 45706,
+      "same_timestamp_events": 14194,
+      "bin_ms": 50.0,
+      "marks": {
+        "add_bid": 64341,
+        "add_ask": 79481,
+        "cancel_bid": 55787,
+        "cancel_ask": 66988,
+        "execute_bid": 12168,
+        "execute_ask": 11490,
+        "other": 11332
+      }
+    }
+  ],
+  "test_events": 78144
+}
