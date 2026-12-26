@@ -13,6 +13,8 @@ for entry in Path('SHA256SUMS').read_text().splitlines():
 print('Release checksums match')
 PY
 python3 replication/verify_totals.py
+python3 replication/six_weeks/verify.py
+python3 -m unittest discover -s replication/six_weeks -v
 python3 replication/integrity_tests.py
 python3 replication/attribution.py
 python3 replication/checks/test_attribution.py

@@ -2,13 +2,27 @@
 
 **Sanath Bharadwaj** · Market microstructure · C++20 and Python · December 2026
 
-[Two-page replication note](paper/Bisque-Nasdaq-Replication.pdf) · [Evidence and methods](replication/README.md) · [Original paper](paper/Bisque-Thesis.pdf) · [Model equations](research/METHODS_V06.md)
+[Latest two-page note](paper/Bisque-Six-Weeks.pdf) · [Six-week results and reproduction](replication/six_weeks/README.md) · [April and June note](paper/Bisque-Nasdaq-Replication.pdf) · [Original paper](paper/Bisque-Thesis.pdf)
 
-How many visible fills will hit each side of the Nasdaq book over the next 500 milliseconds? Bisque compares two ways to improve that forecast. One gives each outside instrument its own weight. The other allows quiet intervals and trading bursts to occur more often than a Poisson model predicts.
+Will any displayed orders on the Nasdaq bid or ask execute in the next 500 milliseconds? If so, how many? Bisque replays market-by-order messages in C++ and uses Python to test probabilistic forecasts for AAPL, MSFT, NVDA and QQQ.
 
-**Allowing for bursts helped on all ten later dates.** Holding expected counts fixed, negative binomial (NB2) reduced joint log loss by **55.07% against Poisson** and **10.53% against geometric**. Separate cross-instrument weights won all five April dates under Poisson, then lost all five June dates.
+## A five-minute update helped on 30 of 30 dates
 
-## Two later weeks with March parameters frozen
+Across **21,013,613 scored fills** in six weeks from July through December 2025, a lagged correction reduced negative binomial log loss by **0.24%**. The gain stayed positive after dropping any one week. NVDA supplied 79.2% of the improvement. Excluding its scores left 19 winning dates.
+
+| What changed in the forecast | Gain in nats per fill | Dates improved |
+|---|---:|---:|
+| Probability of any activity | +0.006899 | 30/30 |
+| Count conditional on activity | −0.005119 | 0/30 |
+| **Combined primary comparison** | **+0.001779** | **30/30** |
+
+The update predicted activity better but assigned less probability to the positive counts that actually occurred. The two rows decompose one result. Values are rounded independently.
+
+**A simple benchmark beat the activity update.** In a follow-up comparison, a trailing frequency estimate had lower binary log loss on all 30 dates. Correcting the original forecast’s odds improved further. Both alternatives were tested after inspecting the primary results and need fresh data. The study has no external registration, independent replication or trading-return test.
+
+Run `python3 replication/six_weeks/verify.py` to check the daily scores, weighting, omissions and decomposition with the Python standard library. [Read the limitations and full comparison](replication/six_weeks/README.md).
+
+## Earlier development evidence from April and June
 
 The test covers 9,964,616 scored visible executions across AAPL, MSFT, NVDA and QQQ. The table shows percentage reductions in joint log loss per execution. Positive values favor the first model.
 
@@ -39,9 +53,9 @@ python3 replication/attribution.py
 
 ## What the counts mean
 
-The research archive spans **1,462,375,972 normalized messages**, **19,959,634 full-day visible executions**, 90 instrument-days and 30 distinct dates on one venue. Adds, cancellations and execution annotations contribute separate messages. Each visible fill counts once. The main April–June score includes empty bins and uses only the 9,964,616 fills in the scoring windows. Apple analyses overlap the same data.
+Across the archive, **2,701,798,214 messages** cover 210 instrument-days on 60 dates. The earlier archive alone spans **1,462,375,972 normalized messages**, **19,959,634 full-day visible executions**, 90 instrument-days and 30 distinct dates on one venue. Adds, cancellations and execution annotations contribute separate messages. Each visible fill counts once. The main April–June score includes empty bins and uses only the 9,964,616 fills in the scoring windows. Apple analyses overlap the same data.
 
-The original [v0.7 audit](research/AUDIT_V07.md) lacked three March validation exports. The [completed March replay](replication/methods/march-check.txt) matched all 20 daily inputs and archived results. The new weeks passed 40 top-of-book checks. A second implementation recovered all 480 daily model-by-instrument likelihood totals. Both implementations use the same feed.
+The original [v0.7 audit](research/AUDIT_V07.md) lacked three March validation exports. The [completed March replay](replication/methods/march-check.txt) matched all 20 daily inputs and archived results. April and June passed 40 top-of-book checks. A second implementation recovered all 480 daily model-by-instrument likelihood totals. Both implementations use the same feed.
 
 This AI-assisted historical study has no external registration or independent review. Prior access to the two later weeks is uncertain. The intervals condition on the specific sessions examined. The study establishes no trading return. Licensed data and per-bin observations are excluded.
 

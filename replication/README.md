@@ -1,5 +1,7 @@
 # Bisque | Two later weeks on Nasdaq
 
+The [July–December evaluation](six_weeks/README.md) now reports all 30 dates from the proposed calendar. The earlier work below informed the design.
+
 The original March code and score tables remain in place. This extension uses AAPL, MSFT, NVDA and QQQ for April 7–11 and June 2–6, 2025. It includes the failures, the 12 candidate count forecasts and the shorter Apple study. The [two-page note](../paper/Bisque-Nasdaq-Replication.pdf) covers the fixed comparisons. The attribution below was devised afterward.
 
 ## Read the numbers without a data subscription

@@ -1,6 +1,8 @@
 # Running the retrospective calibration experiment
 
-The [calculation plan](CALIBRATION_PLAN.md) follows inspection of the original results. Use these sessions for development only. The [next test design](NEXT_TEST.md) is a draft for review.
+The [July–December evaluation](six_weeks/README.md) now reports all 30 dates from the proposed calendar. The earlier work below informed the design.
+
+The [calculation plan](CALIBRATION_PLAN.md) follows inspection of the original results. Use these sessions for development only. The [original design](NEXT_TEST.md) records the proposed test.
 
 ## Public weighting check
 
