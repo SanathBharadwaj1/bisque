@@ -5,6 +5,7 @@ research outputs, subject to the user's applicable data-license terms.
 """
 import argparse,csv,json,hashlib
 from dataclasses import dataclass
+from functools import partial
 from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize
@@ -75,14 +76,21 @@ def pool_matrix(i,mode,d=D,k=len(TAUS)):
             x=np.zeros(k*d);x[l*d+np.array(ext)]=1/len(ext);group.append(x)
     return np.array(group).T
 
-def objective(theta,h,y,seg,hsum,nseg,rate,lam_ridge=RIDGE):
+def expanded_ridge(pm):
+    """Gram penalty in the common rate-normalized lag basis."""
+    return RIDGE * (pm.T @ pm)
+
+
+def objective(theta,h,y,seg,hsum,nseg,rate,lam_ridge=RIDGE,*,penalty=None):
     b=theta[:13];w=theta[13:];m=b[seg]+h@w
     if np.any(m<=0):return float('inf'),np.zeros_like(theta)
     n=max(float(y.sum()),1.);mu=rate*m
-    value=(rate*(nseg@b+hsum@w)-y@np.log(mu))/n+lam_ridge*(w@w)/2
+    grad_penalty = lam_ridge*w if penalty is None else penalty@w
+    ridge = lam_ridge*(w@w) if penalty is None else w@grad_penalty
+    value=(rate*(nseg@b+hsum@w)-y@np.log(mu))/n+ridge/2
     ratio=y/m
     gb=(rate*nseg-np.bincount(seg,weights=ratio,minlength=13))/n
-    gw=(rate*hsum-h.T@ratio)/n+lam_ridge*w
+    gw=(rate*hsum-h.T@ratio)/n+grad_penalty
     return float(value),np.r_[gb,gw]
 
 @dataclass
@@ -103,7 +111,8 @@ class Model:
     def json(self):
         return dict(mode=self.mode,rates=self.rates.tolist(),base=self.base.tolist(),kernels=self.kernels.tolist(),rho=self.rho,weighted_row_mass=self.cap,iterations=self.iterations)
 
-def fit(y,h,seg,mode):
+def fit(y,h,seg,mode,*,matched=False):
+    """Leave the historical parameterization as default for original replications."""
     rates=np.maximum(y.mean(axis=0),1e-8);nseg=np.bincount(seg,minlength=13)
     base=np.zeros((13,D));kernels=np.zeros((len(TAUS),D,D));its=[]
     hn=(h/rates[None,None,:]).reshape(len(y),-1)
@@ -117,7 +126,8 @@ def fit(y,h,seg,mode):
         xsum=x.sum(axis=0)
         initial=np.r_[np.maximum(seasonal/rates[i]*.85,1e-5),np.full(m,.1/m)]
         con={'type':'ineq','fun':lambda p:CAP-p[13:].sum(),'jac':lambda p:np.r_[np.zeros(13),-np.ones(m)]}
-        res=minimize(objective,initial,args=(xp,obs[positive],seg[positive],xsum,nseg,rates[i]),
+        loss = partial(objective, penalty=expanded_ridge(pm)) if matched else objective
+        res=minimize(loss,initial,args=(xp,obs[positive],seg[positive],xsum,nseg,rates[i]),
             jac=True,method='SLSQP',bounds=[(1e-9,None)]*13+[(0,CAP)]*m,
             constraints=[con],options={'maxiter':300,'ftol':2e-9})
         if not res.success or res.x[13:].sum()>CAP+1e-7:raise RuntimeError(f'{mode} {MARKS[i]} {res.message}')

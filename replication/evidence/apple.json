@@ -1,0 +1,195 @@
+{
+  "baselines": {
+    "frequency": 0.11147981099656358,
+    "coefficients": [
+      -4.150742347145901,
+      1.5225291301965767
+    ]
+  },
+  "own_nb_shapes": [
+    0.2734059139347481,
+    0.2575251422581794
+  ],
+  "scores": {
+    "20250312": {
+      "bins": 46560,
+      "executions": 150082,
+      "bursts": 3886,
+      "observed": 0.08346219931271477,
+      "never_cost": 333.8487972508591,
+      "models": {
+        "frequency": {
+          "predicted": 0.11147981099656358,
+          "brier": 0.07728124716306638,
+          "log_loss": 0.29144155320012843,
+          "false_positives": 0,
+          "misses": 3886,
+          "alerts": 0,
+          "cost_per_1000": 333.8487972508591
+        },
+        "poisson": {
+          "predicted": 0.028886635438625154,
+          "brier": 0.07871332943337304,
+          "log_loss": 0.5166944144787861,
+          "false_positives": 1042,
+          "misses": 3298,
+          "alerts": 1630,
+          "cost_per_1000": 305.71305841924396
+        },
+        "nb2": {
+          "predicted": 0.08142610132894121,
+          "brier": 0.07173188940356624,
+          "log_loss": 0.2677406490820795,
+          "false_positives": 2549,
+          "misses": 2950,
+          "alerts": 3485,
+          "cost_per_1000": 308.1829896907216
+        },
+        "logistic": {
+          "predicted": 0.08288743802904029,
+          "brier": 0.07146123753281297,
+          "log_loss": 0.2642498369452946,
+          "false_positives": 1929,
+          "misses": 3080,
+          "alerts": 2735,
+          "cost_per_1000": 306.0352233676976
+        }
+      }
+    },
+    "20250313": {
+      "bins": 46560,
+      "executions": 143889,
+      "bursts": 3778,
+      "observed": 0.0811426116838488,
+      "never_cost": 324.5704467353952,
+      "models": {
+        "frequency": {
+          "predicted": 0.11147981099656358,
+          "brier": 0.0754788339151123,
+          "log_loss": 0.2866267530031522,
+          "false_positives": 0,
+          "misses": 3778,
+          "alerts": 0,
+          "cost_per_1000": 324.5704467353952
+        },
+        "poisson": {
+          "predicted": 0.02754980162628771,
+          "brier": 0.07814252161571644,
+          "log_loss": 0.5608708769465132,
+          "false_positives": 1120,
+          "misses": 3208,
+          "alerts": 1690,
+          "cost_per_1000": 299.65635738831617
+        },
+        "nb2": {
+          "predicted": 0.07576078601628679,
+          "brier": 0.07112249325622698,
+          "log_loss": 0.2692797798405183,
+          "false_positives": 2354,
+          "misses": 2931,
+          "alerts": 3201,
+          "cost_per_1000": 302.36254295532643
+        },
+        "logistic": {
+          "predicted": 0.07843199397308932,
+          "brier": 0.07105376870897989,
+          "log_loss": 0.26571491470538244,
+          "false_positives": 1878,
+          "misses": 3029,
+          "alerts": 2627,
+          "cost_per_1000": 300.55841924398624
+        }
+      }
+    },
+    "20250314": {
+      "bins": 46560,
+      "executions": 134520,
+      "bursts": 3672,
+      "observed": 0.0788659793814433,
+      "never_cost": 315.4639175257732,
+      "models": {
+        "frequency": {
+          "predicted": 0.11147981099656358,
+          "brier": 0.07370979869026847,
+          "log_loss": 0.28190111577278665,
+          "false_positives": 0,
+          "misses": 3672,
+          "alerts": 0,
+          "cost_per_1000": 315.4639175257732
+        },
+        "poisson": {
+          "predicted": 0.025644389094092012,
+          "brier": 0.07155690910984551,
+          "log_loss": 0.5101335038397761,
+          "false_positives": 821,
+          "misses": 3031,
+          "alerts": 1462,
+          "cost_per_1000": 278.0283505154639
+        },
+        "nb2": {
+          "predicted": 0.06954803425714484,
+          "brier": 0.06631325053073209,
+          "log_loss": 0.2523807941675933,
+          "false_positives": 1960,
+          "misses": 2715,
+          "alerts": 2917,
+          "cost_per_1000": 275.34364261168383
+        },
+        "logistic": {
+          "predicted": 0.07310949917817704,
+          "brier": 0.06586397247605233,
+          "log_loss": 0.2476400359768641,
+          "false_positives": 1507,
+          "misses": 2836,
+          "alerts": 2343,
+          "cost_per_1000": 276.0094501718213
+        }
+      }
+    },
+    "overall": {
+      "bins": 139680,
+      "executions": 428491,
+      "bursts": 11336,
+      "observed": 0.0811569301260023,
+      "never_cost": 324.6277205040092,
+      "models": {
+        "frequency": {
+          "predicted": 0.11147981099656358,
+          "brier": 0.07548995992281571,
+          "log_loss": 0.28665647399202243,
+          "false_positives": 0,
+          "misses": 11336,
+          "alerts": 0,
+          "cost_per_1000": 324.6277205040092
+        },
+        "poisson": {
+          "predicted": 0.02736027538633496,
+          "brier": 0.076137586719645,
+          "log_loss": 0.5292329317550251,
+          "false_positives": 2983,
+          "misses": 9537,
+          "alerts": 4782,
+          "cost_per_1000": 294.46592210767466
+        },
+        "nb2": {
+          "predicted": 0.07557830720079095,
+          "brier": 0.06972254439684177,
+          "log_loss": 0.26313374103006376,
+          "false_positives": 6863,
+          "misses": 8596,
+          "alerts": 9603,
+          "cost_per_1000": 295.29639175257734
+        },
+        "logistic": {
+          "predicted": 0.07814297706010222,
+          "brier": 0.06945965957261507,
+          "log_loss": 0.259201595875847,
+          "false_positives": 5314,
+          "misses": 8945,
+          "alerts": 7705,
+          "cost_per_1000": 294.20103092783506
+        }
+      }
+    }
+  }
+}

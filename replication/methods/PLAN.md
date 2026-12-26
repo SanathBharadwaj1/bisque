@@ -1,0 +1,19 @@
+# Bisque extension | What happens before a burst?
+
+Design written before inspecting scores from this extension. Historical dates have been used in prior Bisque studies. This is retrospective, with no independent timestamp or external review.
+
+## One mechanism to falsify
+
+For each side, separate the probability of **any fill** from the number of executions when active. Keep Bisque's zero-truncated NB2 magnitude law. Replace its probability of a positive count with a learned logistic gate. Compare a gate that only sees the two predicted intensities with one that also sees the spread in cents, displayed sizes, relative imbalance, and counts of additions, cancellations and executions in the last completed half second. Measure the incremental value of that book information over recalibration alone. The old conditional means remain inputs. A new gate generally changes the unconditional mean. Repeat the exercise with a direct binary logistic model for at least ten fills across both sides.
+
+## Retrospective schedule
+
+Use XNAS.ITCH Apple MBO. Four previously studied Monday–Friday sets in 2025 begin February 3, February 10, March 3 and March 10. For each adjacent pair fit the own-symbol block of the published stable mean on the earlier Monday–Wednesday. Use the earlier Thursday–Friday for the NB2 shape and all calibration regressions. Score the entire next available week, skipping the February gap. Refit at each fold, never within a scored week. Time is exchange-local. Use a common grid of 45,600 half-second decisions per day from 09:35 to just before 15:55. Reset filters at each open, retaining the five-minute history before the first decision. This is a narrower window than the March publication. All gates use logistic regression with calibration-only standardization and a 0.0001 ridge penalty on slopes. No feature or penalty search.
+
+Primary exploratory contrast is the change in joint count log loss per visible execution for the book gate versus the calibrated intensity gate. Also show Poisson, geometric, common-shape NB2, per-side NB2 and the decomposition of the NB2 improvement over Poisson into occurrence and positive-count terms. Preserve negative outcomes and every date. Give paired resampling intervals using synchronized five-minute blocks within day, 4,000 draws, seed 20261218. Describe date and week stability separately.
+
+For bursts report Brier, binary logarithmic loss, misses and false positives for a miss cost of 4, false alarm cost of 1, cutoff 0.20. Also test ratios 1 and 9 with their implied cutoffs. Compare direct logistic using intensity, book/flow alone and both, and an independent sum of hurdle distributions. Include constant frequency. Record the adverse-selection exposure of unconditional two-sided hypothetical one-share quotes versus withholding both on a high-risk alert. Use the archived shadow statuses, 5 ms latency with 0 and 25 ms sensitivity, 250 ms active lifetime plus cancellation delay, status 3 only as proxy fill. Report fills, lost fills, gross and net midpoint markout after 500 ms in cents with an illustrative 0.05 cent fee per fill. No extrapolation to P&L. Preserve censor counts. No inventory, impact or actual trades.
+
+## Prospective extension
+
+The original cross-symbol test in validation/PROTOCOL.md stays separate. It takes priority. For the Apple supplement lock the final fit from March 10–12 (means), March 13–14 (calibration) and test unchanged on both weeks, April 7–11 and June 2–6. No live outcome-dependent tuning or mid-test releases. Record any prior access or uncertainty about access. A prior-use check and independent time receipt are still outstanding. A calculation that fails to reproduce in either week should be called mixed or negative. Further exploratory tests require a fresh calendar for confirmation.

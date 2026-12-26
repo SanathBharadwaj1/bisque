@@ -1,0 +1,21 @@
+independent audit MSFT 20250310 MATCH
+independent audit AAPL 20250310 MATCH
+independent audit MSFT 20250311 MATCH
+independent audit AAPL 20250311 MATCH
+independent audit NVDA 20250310 MATCH
+independent audit AAPL 20250312 MATCH
+independent audit MSFT 20250312 MATCH
+independent audit QQQ 20250310 MATCH
+independent audit NVDA 20250311 MATCH
+independent audit AAPL 20250313 MATCH
+independent audit MSFT 20250313 MATCH
+independent audit QQQ 20250311 MATCH
+independent audit NVDA 20250312 MATCH
+independent audit AAPL 20250314 MATCH
+independent audit MSFT 20250314 MATCH
+independent audit NVDA 20250313 MATCH
+independent audit QQQ 20250312 MATCH
+independent audit NVDA 20250314 MATCH
+independent audit QQQ 20250313 MATCH
+independent audit QQQ 20250314 MATCH
+PASS | 319,555,962 normalized records | AAPL, MSFT, NVDA, QQQ | March 10–14, 2025
